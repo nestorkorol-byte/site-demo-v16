@@ -8,7 +8,7 @@
     color: black;
 }
 body{
-    background-color: gray;
+    background-color: black;
 }
 .ab{
     top:-10px;
@@ -40,8 +40,8 @@ h1{
     height: 30px;
 }
 img{
-    width: 35px;
-    height: 35px;
+    width: 350px;
+    height: 350px;
 }
 .ratings{
     display: flex;
@@ -54,7 +54,7 @@ img{
     height: 60px;
 }
 .wa{
-    color: white;
+    color: black;
 }
 .wb{
     width: 450px;
